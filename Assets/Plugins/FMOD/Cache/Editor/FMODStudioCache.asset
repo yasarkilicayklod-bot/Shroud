@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/TestEvent
+  m_Name: event:/TESTEvent
   m_EditorClassIdentifier: 
-  Path: event:/TestEvent
+  Path: event:/TESTEvent
   Guid:
     Data1: 1301671126
     Data2: 1135704655
@@ -42,10 +42,10 @@ MonoBehaviour:
   Path: ../Shroud_Audio/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639009223789317178
+  lastModified: 639009821841351727
   FileSizes:
-  - Name: Desktop
-    Value: 758
+  - Name: 
+    Value: 876
   Exists: 1
 --- !u!114 &-4746796167935627629
 MonoBehaviour:
@@ -62,11 +62,63 @@ MonoBehaviour:
   Path: ../Shroud_Audio/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639009223789307505
-  FileSizes:
-  - Name: Desktop
-    Value: 1574
+  lastModified: 639009821841341353
+  FileSizes: []
   Exists: 1
+--- !u!114 &-3540553059725774644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/TESTBEEP
+  m_EditorClassIdentifier: 
+  Path: event:/TESTBEEP
+  Guid:
+    Data1: 320615960
+    Data2: 1189494159
+    Data3: -850131269
+    Data4: -821842435
+  Banks:
+  - {fileID: -4746796167935627629}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 996
+--- !u!114 &-1866279972483549472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GA_Drone_132_A_OpenChords_FA
+  m_EditorClassIdentifier: 
+  Path: event:/GA_Drone_132_A_OpenChords_FA
+  Guid:
+    Data1: 901042245
+    Data2: 1082429166
+    Data3: -184844624
+    Data4: 1770354323
+  Banks:
+  - {fileID: -4746796167935627629}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 25454
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -84,10 +136,12 @@ MonoBehaviour:
   - {fileID: -4746796167935627629}
   EditorEvents:
   - {fileID: -6794905662588960718}
+  - {fileID: -1866279972483549472}
+  - {fileID: -3540553059725774644}
   EditorParameters: []
   MasterBanks:
   - {fileID: -4746796167935627629}
   StringsBanks:
   - {fileID: -5981970021615583910}
-  cacheTime: 639009223789317178
+  cacheTime: 639009821841351727
   cacheVersion: 131634
